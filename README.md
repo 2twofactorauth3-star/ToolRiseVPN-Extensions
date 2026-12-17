@@ -2,15 +2,15 @@
 
 Расширение для HTTPS-сайтов в браузере. Выберите страну вручную или включите автовыбор. В разделе «Сайты» можно добавить исключения.
 
-## Скачать 1.0.2
+## Скачать 1.0.3
 
 | Браузер | Архив |
 | --- | --- |
-| **Microsoft Edge** | [Edge.zip](https://github.com/2twofactorauth3-star/ToolRiseVPN-Extensions/releases/download/v1.0.2/Edge.zip) |
-| Chrome, Яндекс Браузер, Brave, Opera, Opera GX, Vivaldi, Chromium, Thorium, Ungoogled Chromium, Naver Whale, Comet и Cent Browser | [Chromium.zip](https://github.com/2twofactorauth3-star/ToolRiseVPN-Extensions/releases/download/v1.0.2/Chromium.zip) |
-| Firefox, Zen Browser, Waterfox, Floorp и LibreWolf | [Firefox.zip](https://github.com/2twofactorauth3-star/ToolRiseVPN-Extensions/releases/download/v1.0.2/Firefox.zip) |
-| Vivaldi для Android · тестовая версия | [Vivaldi-Android.zip](https://github.com/2twofactorauth3-star/ToolRiseVPN-Extensions/releases/download/v1.0.2/Vivaldi-Android.zip) |
-| Vivaldi для Android · помощник для установленного Happ | [Android-Happ.zip](https://github.com/2twofactorauth3-star/ToolRiseVPN-Extensions/releases/download/v1.0.2/Android-Happ.zip) |
+| **Microsoft Edge** | [Edge.zip](https://github.com/2twofactorauth3-star/ToolRiseVPN-Extensions/releases/download/v1.0.3/Edge.zip) |
+| Chrome, Яндекс Браузер, Brave, Opera, Opera GX, Vivaldi, Chromium, Thorium, Ungoogled Chromium, Naver Whale, Comet и Cent Browser | [Chromium.zip](https://github.com/2twofactorauth3-star/ToolRiseVPN-Extensions/releases/download/v1.0.3/Chromium.zip) |
+| Firefox, Zen Browser, Waterfox, Floorp и LibreWolf | [Firefox.zip](https://github.com/2twofactorauth3-star/ToolRiseVPN-Extensions/releases/download/v1.0.3/Firefox.zip) |
+| Vivaldi для Android · тестовая версия | [Vivaldi-Android.zip](https://github.com/2twofactorauth3-star/ToolRiseVPN-Extensions/releases/download/v1.0.3/Vivaldi-Android.zip) |
+| Vivaldi для Android · помощник для установленного Happ | [Android-Happ.zip](https://github.com/2twofactorauth3-star/ToolRiseVPN-Extensions/releases/download/v1.0.3/Android-Happ.zip) |
 
 Выберите ZIP в таблице. В автоматических архивах GitHub «Source code» только документация.
 
@@ -39,6 +39,10 @@
 В [@toolrisevpn_bot](https://t.me/toolrisevpn_bot) откройте «Мои подписки», скопируйте ссылку устройства и вставьте её в расширение. Включите прокси и обновите открытые страницы.
 
 На компьютере проверены Chromium, Opera, Vivaldi, Thorium, Ungoogled Chromium, Naver Whale, Firefox, Zen Browser, Waterfox и Floorp. Остальные перечислены по совместимости движка. Для Safari готовой сборки пока нет.
+
+## Если браузер спрашивает пароль
+
+Нажмите «Отмена». Расширение само использует ключ подписки. Проверьте доступ ToolRiseVPN ко всем сайтам в настройках расширения, обновите подписку и повторите подключение. Пароль сервера не требуется.
 
 ## Что проходит через прокси
 
